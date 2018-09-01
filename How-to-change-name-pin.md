@@ -1,6 +1,12 @@
-# Required HW:
+# Required HW
 
-Arduino compatible board, capable of running example from this repository. In case of 5V arduino, power module from 5V pin on arduino via silicone diode (1nXXXX) to battery pin of module, this will provide 0.7V drop so module is powered with 4.3V. Connect pin Rx,Tx pins via 3k3 resistor (to provide over voltage protection) specified in serial port used to communicate with module.
+Arduino compatible board, capable of running example from this repository.
+
+# How to connect
+
+In case of 5V arduino, power module from 5V pin on arduino via silicone diode (1nXXXX) to battery pin of module, this will provide 0.7V drop so module is powered with 4.3V. Connect pin Rx,Tx pins via 3k3 resistor (to provide over voltage protection) specified in serial port used to communicate with module.
+
+# SW part
 
 Upload sketch from example directory to arduino. Run serial monitor and wait while automatic communication stop, at the start of sketch basic module information are requested. After while type . (dot) and hit enter this will run function to enter PSKey configuration mode, repeat this until "Config Mode!" is writen on serial console, like this:
 
