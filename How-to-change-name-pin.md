@@ -35,7 +35,9 @@ sending raw data: c5c7c7c9d0d7c9d1cd
 
 Config mode!**
 
+
 now you can hit 'h' to show help menu, which tell you this:
+
 
 read name               n
 
@@ -81,7 +83,9 @@ read class of device    c
 
 write class of device   C
 
+
 typing Nnewname and hiting enter will write new name to module eeprom:
+
 
 Writing name:newname
 
@@ -144,7 +148,6 @@ same works for pin: p for reading pin ad P12345678 for seting PIN to 12345678:
 
 Writing pin: 12345678
 
-
 sending raw data: 31bf083132333435363738
 
 received raw data: 41bf08
@@ -181,7 +184,7 @@ BF ⸮
 38 8
 
 
-read baudrate did not work for me, but writing it works: B8 set baudrate to 115200 as help stated.
 
+read baudrate did not work for me, but writing it works: B8 set baudrate to 115200 as help stated.
 
 q will end configuration mode and module will return to standard mode.
