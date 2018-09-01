@@ -30,10 +30,15 @@ read all PSKeys         A
 quit config mode        q
 read baudrate           b
 setBaudrate:
+
          use B0 for 1200b
+
          use B1 for 2400b
+
          use B2 for 4800b
+
          use B3 for 9600b
+
         use B4 for 14400b
         use B5 for 19200b
         use B6 for 38400b
