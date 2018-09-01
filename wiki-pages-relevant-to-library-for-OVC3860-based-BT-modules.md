@@ -1,1 +1,0 @@
-[how PSKey comunication works](https://github.com/tomaskovacik/OVC3860/wiki/PSKey-configuration-mode-for-OVC3860-based-bluetooth-audio-modules)
