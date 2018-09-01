@@ -5,33 +5,22 @@ Arduino compatible board, capable of running example from this repository. In ca
 Upload sketch from example directory to arduino. Run serial monitor and wait while automatic communication stop, at the start of sketch basic module information are requested. After while type . (dot) and hit enter this will run function to enter PSKey configuration mode, repeat this until "Config Mode!" is writen on serial console, like this:
 
 
-`press h for help`
+`press h for help
+sending AT#MF
 
-`sending AT#MF`
+sending AT#CY
 
-`sending AT#CY`
+sending AT#MV
 
-
-`sending AT#MV`
-
-
-`BT Disconnected`
-
-`Music stoped/paused.`
-
-`Auto connect Off`
-
-`AutoConnect Off`
-
-`Auto answer Off`
-
-`HFP Disconnected`
-
-`reseting module`
-
-`sending raw data: c5c7c7c9d0d7c9d1cd`
-
-`Config mode!`
+BT Disconnected
+Music stoped/paused.
+Auto connect Off
+AutoConnect Off
+Auto answer Off
+HFP Disconnected
+reseting module
+sending raw data: c5c7c7c9d0d7c9d1cd
+Config mode!`
 
 
 now you can hit 'h' to show help menu, which tell you this:
