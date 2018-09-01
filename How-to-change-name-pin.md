@@ -31,7 +31,7 @@ reseting module
 
 sending raw data: c5c7c7c9d0d7c9d1cd
 
-Config mode!> 
+Config mode!
 
 
 now you can hit 'h' to show help menu, which tell you this:
@@ -51,44 +51,27 @@ read baudrate           b
 
 setBaudrate:
 
-         use B0 for 1200b
+use B0 for 1200b
 
-         use B1 for 2400b
-
-         use B2 for 4800b
-
-         use B3 for 9600b
-
-        use B4 for 14400b
-
-        use B5 for 19200b
-
-        use B6 for 38400b
-
-        use B7 for 57600b
-
-       use B8 for 115200b
- 
-       use B9 for 230400b
- 
-       use BA for 460800b
- 
-       use BB for 921600b
+use B1 for 2400b
+use B2 for 4800b
+use B3 for 9600b
+use B4 for 14400b
+use B5 for 19200b
+use B6 for 38400b
+use B7 for 57600b
+use B8 for 115200b
+use B9 for 230400b
+use BA for 460800b
+use BB for 921600b
 
 read mode               m
-
 read class of device    c
-
 write class of device   C
-
-
 typing Nnewname and hiting enter will write new name to module eeprom:
 
-
 Writing name:newname
-
 sending raw data: 31c70106e65776e616d65000000000
-
 received raw data: 41c7010
 
 hiting n will read currently writen name:
