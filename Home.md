@@ -1,3 +1,5 @@
 Welcome to the OVC3860 wiki!
 
-check links on right side ->>>
+[How to change name and pin](https://github.com/tomaskovacik/OVC3860/wiki/How-to-change-name-pin)
+
+[PSKey configuration mode for OVC3860 based bluetooth audio modules](https://github.com/tomaskovacik/OVC3860/wiki/PSKey-configuration-mode-for-OVC3860-based-bluetooth-audio-modules)
