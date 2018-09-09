@@ -20,19 +20,25 @@ for more info see enterConfigMode() in OVC3860.cpp
 
 all messages in this mode are at least 4bytes long, based on this structure:
 
-1st byte is used as indication of message type (upper 4bits) and as part of address (lower 4bits).<br>
-2nd byte address<br>
-3st and 4th byte number of bytes to by send.<br>
++ TYPE (4bits)
++ ADDR (12bits)
++ SIZE (16bits)
+
+0xTYPE+ADDR 0xADDR 0xSIZE 0xSIZE
+
++ 1st byte is used as indication of message type (upper 4bits) and as part of address<br>
++ 2nd byte address <br>
++ 3st and 4th byte number of bytes to by send.<br>
 
 message types (bits 7,6,5,4 of byte 1):<br>
-0x1* read<br>
-0x2* response to read<br>
-0x3* write<br>
-0x4* response to write <br>
-0x5* used to quit configuration mode (command ??)<br>
++ 0x1* read<br>
++ 0x2* response to read<br>
++ 0x3* write<br>
++ 0x4* response to write <br>
++ 0x5* used to quit configuration mode (command ??)<br>
 
 If we send for example **0x11, 0xc7, 0x00, 0x10** (read module name) we are sending:<br>
-0x1* - read data from address 0x01c7, size 0x0010 - sixteen characters<br>
+0x1* - read data from address 0x*1c7, size 0x0010 - sixteen characters<br>
 
 module will responce with:
 
