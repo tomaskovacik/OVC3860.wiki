@@ -24,7 +24,7 @@ all messages in this mode are at least 4bytes long, based on this structure:
 + ADDR (12bits)
 + SIZE (16bits)
 
-0xTYPE+ADDR 0xADDR 0xSIZE 0xSIZE
+0xTYPE(4bits)+ADDR(upper4bits) 0xADDR(8bits) 0xSIZE 0xSIZE
 
 + 1st byte is used as indication of message type (upper 4bits) and as part of address<br>
 + 2nd byte address <br>
