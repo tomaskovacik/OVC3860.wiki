@@ -10,7 +10,7 @@ In case of 5V arduino, power module from 5V pin on arduino via silicone diode (1
 
 Upload sketch from example directory to arduino.
 
-!!! DEBUG MODE MUST BE DEFINED(so no commented out!) IN OVC3860.h !!!
+If debug mode is not implemented in OVC3860.h some command did not output anything, so have DEBUG defined in OVC3860.h is recomanded if using PSKey configuration mode with example from this repository.
 
 Run serial monitor and wait while automatic communication stop, at the start of sketch basic module information are requested. After while type . (dot) and hit enter this will run function to enter PSKey configuration mode, repeat this until "Config Mode!" is writen on serial console, like this:
 
