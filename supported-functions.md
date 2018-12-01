@@ -171,4 +171,35 @@ writeClassOfDevice(); // write class of device
 readBTAddress(); //read bluetooth address of module
 
 resetModule();//reset module HW way = puting reset pin low and then high
+
+/*
+ * taken from https://github.com/tomaskovacik/kicad-library/blob/master/library/datasheet/OVC3860_based_modules/BLK-MD-SPK-B_AT_Command_set_original.pdf
+ * did not work on my modules, but I "implemented" it
+ */
+
+pbSyncBySim(); //causes the module to synchronize the phonebook which is stored by SIM
+
+pbSyncByPhone(); //causes the module to synchronize the phonebook which is stored by phone
+
+pbReadNextItem(); //causes the module to read next one phonebook item from phone or local
+
+pbReadPreviousItem(); //causes the module to read previous one phonebook item from phone or local
+
+pbSyncByDialer(); //causes the module to synchronize the dialed calls list
+
+pbSyncByReceiver(); //causes the module to synchronize the received calls list
+
+pbSyncByMissed(); causes the module to synchronize the missed calls list
+
+pbSyncByLastCall(); //causes the module to synchronize the last call list
+
+getLocalLastDialedList(); //causes the module to read one of recently dialed call number(record by module)
+
+getLocalLastReceivedList(); //causes the module to read one of recently received call number(record by module)
+
+getLocalLastMissedList(); //causes the module to read one of recently missed call number(record by module)
+
+dialLastReceivedCall(); //causes the module to dial last received phone number
+
+clearLocalCallHistory(); //causes the module to clear call history(record by module)
 ```
