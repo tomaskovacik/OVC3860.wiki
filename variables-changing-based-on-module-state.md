@@ -1,19 +1,23 @@
 Main code should periodically check buffer of serial port communicating with module to catch any event sent from module which define module state(by calling BT.getNextEventFromBT()), here is list of variables and available values and that they mean.
 
 # Avalaible variables
-BTState
-HFPState
-A2DPState
-AVRCPState
-CallState
-MusicState
-PowerState
-Audio
-AutoAnswer
-AutoConnect
+
+ - BTState
+ - HFPState
+ - A2DPState
+ - AVRCPState
+ - CallState
+ - MusicState
+ - PowerState
+ - Audio
+ - AutoAnswer
+ - AutoConnect
 
 # Getting variable value
+
 All of these variables are accessible from main code:
+
+```c
 OVC3860 BT(&swSerial, 5);
 BT.BTState
 BT.HFPState
@@ -25,6 +29,7 @@ BT.PowerState
 BT.Audio
 BT.AutoAnswer
 BT.AutoConnect
+```
 
 # Allowed values
 ## State of BT module (variable: BTState)
