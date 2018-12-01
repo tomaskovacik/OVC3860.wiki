@@ -15,20 +15,65 @@ Main code should periodically check buffer of serial port communicating with mod
 
 # Getting variable value
 
-All of these variables are accessible from main code:
+All of these variables are accessible from main code, check [code](https://github.com/tomaskovacik/OVC3860/blob/master/examples/OVC3860/OVC3860.ino#L469) in example folder:
 
 ```c
 OVC3860 BT(&swSerial, 5);
-BT.BTState
-BT.HFPState
-BT.A2DPState
-BT.AVRCPState
-BT.CallState
-BT.MusicState
-BT.PowerState
-BT.Audio
-BT.AutoAnswer
-BT.AutoConnect
+
+  if (BTState != BT.BTState) {
+    printBTState();
+    BTState = BT.BTState;
+  }
+
+  if (CallState != BT.CallState) {
+    printCallState();
+    CallState = BT.CallState;
+  }
+
+  if (MusicState != BT.MusicState) {
+    printMusicState();
+    MusicState = BT.MusicState;
+  }
+
+  if (PowerState != BT.PowerState) {
+    printPowerState();
+    PowerState = BT.PowerState;
+  }
+
+  if (Audio != BT.Audio) {
+    printAudio();
+    Audio = BT.Audio;
+  }
+
+  if (AutoConnect != BT.AutoConnect) {
+    printAutoConnect();
+    AutoConnect = BT.AutoConnect;
+  }
+
+  if (AutoAnswer != BT.AutoAnswer) {
+    printAutoAnswer();
+    AutoAnswer = BT.AutoAnswer;
+  }
+
+  if (HFPState != BT.HFPState) {
+    printHFPState();
+    HFPState = BT.HFPState;
+  }
+
+  if (A2DPState != BT.A2DPState) {
+    printA2DPState();
+    A2DPState = BT.A2DPState;
+  }
+
+  if (AVRCPState != BT.AVRCPState) {
+    printAVRCPState();
+    AVRCPState = BT.AVRCPState;
+  }
+
+  if (volume != BT.volume) {
+    Serial.print("Volume: "); Serial.println(BT.volume);
+    volume = BT.volume;
+}
 ```
 
 # Allowed values
