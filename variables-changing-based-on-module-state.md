@@ -80,10 +80,22 @@ BT.AutoConnect
  - Off
  - On
 
-## State of Audio (variable: Audi)
+## State of Audio (variable: Audi0)
 
  - ASR_16000
- - 
- - 
- - 
- - 
+ - ASR_32000
+ - ASR_44100
+ - ASR_44800
+ - CodecClosed
+ - ConfigError
+ - PhoneCall
+
+## Configuration of auto answer (variable: AutoAnswer)
+
+ - Off
+ - On
+
+## Configuration of auto config (variable: AutoConnect)
+
+ - Off
+ - On
