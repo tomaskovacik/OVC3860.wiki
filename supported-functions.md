@@ -2,6 +2,7 @@
 
 OVC3860(*wareSerial *ser, uint8_t resetPin) // constructor,1st parameter is pointer to serial device (HW,SW), 2nd is pin connected to reset pin of module
 
+~OVC3860() //desctructor
 
 begin(uint32_t baudrate = 115200); //parameter baudrate is communication speed between MCU and arduino, default 115200
 
