@@ -6,4 +6,4 @@ Welcome to the OVC3860 wiki!
 
 [Supported function](https://github.com/tomaskovacik/OVC3860/wiki/supported-functions)
 
-[Variables set by library based on module state](https://github.com/tomaskovacik/OVC3860/wiki/variables-changing-based-on-module-state)
+[Variables set by library based on module state](https://github.com/tomaskovacik/OVC3860/wiki/variables-set-based-on-module-state)
