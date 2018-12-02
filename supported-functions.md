@@ -1,4 +1,8 @@
 ```c
+
+OVC3860(*wareSerial *ser, uint8_t resetPin) // constructor,1st parameter is pointer to serial device (HW,SW), 2nd is pin connected to reset pin of module
+
+
 begin(uint32_t baudrate = 115200); //parameter baudrate is communication speed between MCU and arduino, default 115200
 
 sendData(String cmd); //construct string of AT+cmd and send it to serial port
